@@ -1,0 +1,77 @@
+:root{
+  --Yellow: hsl(47, 88%, 63%);
+  --White: hsl(0, 0%, 100%);
+  --Gray: hsl(0, 0%, 42%);
+  --Black: hsl(0, 0%, 7%);
+}
+@font-face {
+    font-family: myfont;
+    src: url("./assets/fonts/static/Figtree-ExtraBold.ttf");
+}
+
+*   {
+    margin: 0;
+    font-family: myfont;
+    padding: 0;
+}
+body{
+    margin: 0;
+    background-color: var(--Yellow);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.card {
+    max-width: 500px;
+    background-color: var(--White);
+    border-radius: 20px;
+    box-shadow: 5px 10px;
+}
+.card-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+.card-img {
+    padding: 20px;   
+}
+.card-body, 
+.card-footer {
+    padding: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background: var(--Yellow);
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    font-style: 900;
+}
+.card-body p {
+    color: var(--Gray);
+}
+.card-section {
+    padding: 0px 20px;
+}
+.card-section button {
+    margin-bottom: 15px;
+}
+.card-body h2 {
+    margin-bottom: 15px;
+}
+.card-footer img{
+    width: 40px;
+    margin-right: center;
+}
+.avatar {
+    display: flex;
+    align-items: center;
+}
+.footer {
+    margin: 0
+    padding 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
